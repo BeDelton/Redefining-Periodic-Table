@@ -19,10 +19,8 @@ def draw_sorted_grid(sort_by="number", ascending=True, per_row=10, title=None):
         ax.add_patch(Rectangle((x, -y - 0.95), 0.95, 0.95,
                                fill=False, edgecolor="black"))
         ax.text(x + 0.05, -y - 0.05, str(row["number"]), fontsize=7, va="top")
-        ax.text(x + 0.475, -y - 0.5, str(row["name"])[:2], fontsize=11,
-                ha="center", va="center")
-        ax.text(x + 0.475, -y - 0.85, str(row[sort_by])[:8], fontsize=6,
-                ha="center", va="bottom")
+        ax.text(x + 0.475, -y - 0.5, str(row["symbol"]), fontsize=11, ha="center", va="center")
+        ax.text(x + 0.475, -y - 0.85, str(row[sort_by])[:8], fontsize=6, ha="center", va="bottom")
 
     ax.set_xlim(-0.2, per_row + 0.2)
     ax.set_ylim(-rows - 0.2, 0.2)
